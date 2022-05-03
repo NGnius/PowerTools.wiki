@@ -25,6 +25,9 @@ Graphics Processing Unit: the graphics processor, the Steam Deck uses one with R
 PowerPlay Table: AMD's power settings for their GPUs
 
 # Miscellaneous
+## Can this damage my Steam Deck?
+If you're responsible with how you use it, no. Generally, software can't damage hardware unless there are already existing issues. Of course, you can always set the fan to off (0 RPM) for too long and kill components from overheating; don't be surprised that when you swing a hammer at a wall you put a whole in it.
+
 ## ;)
 Clicking where you shouldn't be, I see...
 
