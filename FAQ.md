@@ -26,7 +26,7 @@ PowerPlay Table: AMD's power settings for their GPUs
 
 # Miscellaneous
 ## Can this damage my Steam Deck?
-If you're responsible with how you use it, no. Generally, software can't damage hardware unless there are already existing issues. Of course, you can always set the fan to off (0 RPM) for too long and kill components from overheating; don't be surprised by putting a hole in the wall when swinging a hammer at it.
+If you're responsible with how you use it, no. Generally, software can't damage hardware unless there are already existing issues. Of course, you can always set the fan to off (0 RPM) for too long and kill components from overheating; don't be surprised by a fresh hole in the wall when swinging a hammer at it.
 
 ## ;)
 Clicking where you shouldn't be, I see...
