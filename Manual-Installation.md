@@ -1,4 +1,4 @@
-Ideally, the latest PowerTools release can be installed from https://plugins.deckbrew.xyz/.
+Ideally, the latest PowerTools release can be installed from https://plugins.deckbrew.xyz/ after installing [PluginLoader](https://github.com/SteamDeckHomebrew/PluginLoader).
 
 If you are having trouble with getting that to work, you can install the latest release from GitHub manually as follows.
 
