@@ -1,6 +1,12 @@
 PowerTools is totally bug free and this page does not need to exist! /s
 
-# PowerTools UI is unresponsive
+# Powertools UI is frozen
+Use the touchscreen. Controller controls do not work... [yet](https://github.com/SteamDeckHomebrew/PluginLoader/pull/41).
+
+Friendly reminder: if you don't read the [PluginLoader README](https://github.com/SteamDeckHomebrew/PluginLoader#caveats), you've only got yourself to blame.
+
+# PowerTools UI is broken
+(sliders aren't lined up with a notch, settings can't be changed)
 
 The PowerTools files are corrupt or an unsupported version of PluginLoader is being used.
 
