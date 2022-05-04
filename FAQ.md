@@ -16,6 +16,9 @@ Restart your Steam Deck. Nothing in PowerTools is persistent.
 ## Why is X the default?
 I don't know, ask Valve. Most of the defaults are pretty logical, so none of them should be too objectionable.
 
+## What does disabling SMT do?
+The SMT toggle in PowerTools doesn't actually disable
+
 # TLA (Three Letter Acronyms)
 ## CPU
 Central Processing Unit: the main processor, the Steam Deck uses one with Zen2 architecture
@@ -23,6 +26,8 @@ Central Processing Unit: the main processor, the Steam Deck uses one with Zen2 a
 Graphics Processing Unit: the graphics processor, the Steam Deck uses one with RDNA2 architecture
 ## PPT
 PowerPlay Table: AMD's power settings for their GPUs
+## SMT
+Simultaneous MultiThreading: The generic term for making one logical core act like more than one core, equivalent to Intel's "hyperthreading".
 
 # Miscellaneous
 ## Can this damage my Steam Deck?
