@@ -17,7 +17,7 @@ Restart your Steam Deck. Nothing in PowerTools is persistent.
 I don't know, ask Valve. Most of the defaults are pretty logical, so none of them should be too objectionable.
 
 ## What does disabling SMT do?
-The SMT toggle in PowerTools doesn't actually disable SMT. Instead it disables every second CPU, since every group of two CPUs is one logical CPU core. The SteamOS uses an older version of MangoHud (the performance overlay) which [crashes when CPUs are disabled like that](https://github.com/flightlessmango/MangoHud/issues/737).
+The SMT toggle in PowerTools doesn't actually disable SMT. Instead it disables every second CPU, since every group of two CPUs is one logical CPU core. Valve's SteamOS uses an older version of MangoHud (the performance overlay) which [crashes when CPUs are disabled like that](https://github.com/flightlessmango/MangoHud/issues/737).
 
 # TLA (Three Letter Acronyms)
 ## CPU
