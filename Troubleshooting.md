@@ -18,5 +18,7 @@ Refer to https://github.com/NGnius/PowerTools/wiki/Manual-Installation for manua
 
 # My performance overlay is gone!
 
-Disabling SMT in PowerTools will crash the performance overlay. Next time, please read the warning.
+Disabling SMT in PowerTools will crash the performance overlay.
+Next time, please read the warning.
+Restart your Steam Deck to get the performance overlay back.
 
