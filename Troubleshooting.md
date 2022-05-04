@@ -16,3 +16,7 @@ Please re-install the latest release of PowerTools and PluginLoader. Dev or nigh
 
 Refer to https://github.com/NGnius/PowerTools/wiki/Manual-Installation for manual installation instructions
 
+# My performance overlay is gone!
+
+Disabling SMT in PowerTools will crash the performance overlay. Next time, please read the warning.
+
