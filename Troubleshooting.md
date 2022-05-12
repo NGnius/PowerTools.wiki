@@ -5,12 +5,16 @@ Use the touchscreen. Controller controls do not work... [yet](https://github.com
 
 Friendly reminder: if you don't read the [PluginLoader README](https://github.com/SteamDeckHomebrew/PluginLoader#caveats), you've only got yourself to blame.
 
-# PowerTools UI is broken
+# PowerTools UI is broken after installation
 (sliders aren't lined up with a notch, settings can't be changed)
 
 The PowerTools files are corrupt or an unsupported version of PluginLoader is being used.
 
 Please re-install the latest release of PowerTools and PluginLoader. Dev or nightly versions (including SteamOS Beta versions) are never guaranteed to work.
+
+# PowerTools UI is broken after SteamOS update
+
+Sometimes SteamOS changes their UI code, which breaks PowerTools' UI as well. If there's a version of PowerTools released after the SteamOS update, install the latest version of PowerTools. Otherwise, wait for an update to PowerTools which fixes the UI issues.
 
 # PowerTools does not install
 
