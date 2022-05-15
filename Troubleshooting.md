@@ -26,3 +26,8 @@ Disabling SMT in PowerTools will crash the performance overlay.
 Next time, please read the warning.
 Restart your Steam Deck to get the performance overlay back.
 
+# Something else
+
+Please send the log to NGnius (on Discord or in a GitHub issue).
+The log is located at `/tmp/powertools.log`, but will get deleted when you restart your Deck.
+
