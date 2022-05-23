@@ -19,5 +19,7 @@ Using additional `git` commands, different PowerTools versions (latest dev versi
 
 # Uninstall
 
-I'm sorry to see you go, but all good things must end. This is quite simple: in a terminal, run `sudo rm -rf ~/homebrew/plugins/PowerTools`. Be careful to type that exactly, otherwise you may delete something else that you didn't mean to.
+I'm sorry to see you go, but all good things must end. This is quite simple: 
+
+In a terminal, run `sudo rm -rf ~/homebrew/plugins/PowerTools`. Be careful to type that exactly, otherwise you may delete something else that you didn't mean to.
 
