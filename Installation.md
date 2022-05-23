@@ -9,11 +9,15 @@ Ideally, the latest PowerTools release can be installed from https://beta.deckbr
 
 # Manual Installation
 
-If you are having trouble with getting that to work, you can install the latest release from GitHub manually as follows.
+If you are having trouble with getting that to work, you can install the latest version from GitHub manually.
 
 1. Do steps 1 & 2 from [Regular Installation](https://github.com/NGnius/PowerTools/wiki/Installation#regular-installation)
 2. Navigate your Steam Deck's terminal to the plugins folder: run `cd ~/homebrew/plugins`
 3. Clone the PowerTools GitHub repository: run `sudo git clone https://github.com/NGnius/PowerTools/`
 
 Using additional `git` commands, different PowerTools versions (latest dev version, older releases, etc.) can be installed instead.
+
+# Uninstall
+
+I'm sorry to see you go, but all good things must end. This is quite simple: in a terminal, run `sudo rm -rf ~/homebrew/plugins/PowerTools`. Be careful to type that exactly, otherwise you may delete something else that you didn't mean to.
 
