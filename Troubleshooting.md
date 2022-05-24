@@ -29,6 +29,6 @@ Restart your Steam Deck to get the performance overlay back.
 # Something else
 ![IT Crowd turn if off and on again](https://d2nzqyyfd6k6c7.cloudfront.net/have_you_tried_turning_it_off_and_on_again.gif)
 
-Please send the log and a detailed description of the issue to NGnius (on Discord or in a GitHub issue).
+Please send the log and a detailed description of the issue to NGnius (on [Discord](https://discord.gg/ZU74G2NJzk) or in a GitHub issue).
 The log is located at `/tmp/powertools.log`, but will get deleted when you restart your Deck.
 
