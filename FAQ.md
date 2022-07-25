@@ -31,7 +31,10 @@ Simultaneous MultiThreading: The generic term for making one logical core act li
 
 # Miscellaneous
 ## Can this damage my Steam Deck?
-Generally, software can't damage hardware unless there are already existing issues. Of course, always use responsibly; don't be surprised by a fresh hole in the wall when swinging a hammer at it.
+Generally, user software can't damage hardware unless there are already existing issues. Of course, always use responsibly; don't be surprised by a fresh hole in the wall when swinging a hammer at it.
+
+## Does this work on SteamOS Beta versions?
+Probably. It isn't tested on Beta because NGnius only has one Steam Deck, but the differences are usually too minor to cause major issues with PowerTools. Using PowerTools on SteamOS Beta isn't officially supported, which means bugs probably won't get fixed.
 
 ## This is really great, how can I support you?
 I already make enough money, thanks. If you really want, donate to some FOSS foundation and/or support a project that's mission critical.
