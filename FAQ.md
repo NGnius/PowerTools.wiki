@@ -1,6 +1,6 @@
 # Functionality
 ## How does PowerTools work?
-PowerTools interacts with the system in roughly the same way as outlined in [here](https://not.a.link/).
+PowerTools interacts with the system in roughly the same way as outlined in [here](Equivalent-Commands).
 PowerTools does not save any data by default; it reads and writes to the SteamOS system (mostly the Linux kernel).
 Since no data is saved, a reboot will reset all PowerTools settings back to default.
 
