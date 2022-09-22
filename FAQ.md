@@ -9,7 +9,7 @@ There's a few reasons for this, depending on the values in question, but it all 
 Most limits can be justified by the [specs of the Steam Deck](https://www.steamdeck.com/en/tech) or the allowed values for a specific kernel API.
 
 ## How do I reset to default settings?
-Restart your Steam Deck. Nothing in PowerTools is persistent, unless you enable persistence (in which case: turn off the toggle, *then* restart your Deck).
+Restart your Steam Deck. Nothing in PowerTools is persistent, unless you enable persistence (in which case: turn off the toggle, *then* restart your Deck). Or just press the Default button, but I'd imagine you would have found that already.
 
 ## Why is X the default?
 I don't know, ask Valve. Most of the defaults are pretty logical, so none of them should be too objectionable.
