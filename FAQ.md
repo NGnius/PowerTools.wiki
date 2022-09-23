@@ -81,9 +81,9 @@ If you design a custom cooler or dock for safe overclocking and want PowerTools 
 ## Does this work on SteamOS Beta versions?
 Probably. It isn't tested on Beta because NGnius only has one Steam Deck, but the differences are usually too minor to cause major issues with PowerTools. Using PowerTools on SteamOS Beta isn't officially supported, which means bugs probably won't get fixed.
 
-## Does this work on <other handheld>?
+## Does this work on \<other handheld>?
 No. Consider trying out HandyPT instead, since it has better support for other devices.
-If you're the manufacturer of <other handheld> and you want PowerTools to support it, send the device to NGnius.
+If you're the manufacturer of \<other handheld> and you want PowerTools to support it, send the device to NGnius.
 Or, if you've got way more money than sense, buy an extra device to send to NGnius.
 
 ## Why am I stuck in an unhappy marriage?
