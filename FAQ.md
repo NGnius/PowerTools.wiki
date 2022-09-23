@@ -73,8 +73,18 @@ No, that's five letters
 ## Can this damage my Steam Deck?
 Generally, user software can't damage hardware unless there are already existing issues. Of course, always use responsibly; don't be surprised by a fresh hole in the wall when swinging a hammer at it.
 
+## Can this overclock my Steam Deck?
+No, and please don't overclock your Steam Deck.
+The Steam Deck is designed to run safely with ~20W of sustained power, so giving it more heat to deal with is a surefire way to reduce the lifespan of the device.
+If you design a custom cooler or dock for safe overclocking and want PowerTools to support it, send one to NGnius.
+
 ## Does this work on SteamOS Beta versions?
 Probably. It isn't tested on Beta because NGnius only has one Steam Deck, but the differences are usually too minor to cause major issues with PowerTools. Using PowerTools on SteamOS Beta isn't officially supported, which means bugs probably won't get fixed.
+
+## Does this work on <other handheld>?
+No. Consider trying out HandyPT instead, since it has better support for other devices.
+If you're the manufacturer of <other handheld> and you want PowerTools to support it, send the device to NGnius.
+Or, if you've got way more money than sense, buy an extra device to send to NGnius.
 
 ## Why am I stuck in an unhappy marriage?
 Because your failure to communicate and/or get a divorce have left you trapped in a prison of your own creation.
