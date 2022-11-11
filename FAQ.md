@@ -90,5 +90,5 @@ Or, if you've got way more money than sense, buy an extra device to send to NGni
 Because your failure to communicate and/or get a divorce have left you trapped in a prison of your own creation.
 
 ## This is really great, how can I support you?
-I already make enough money, thanks. If you really want, donate to some FOSS foundation and/or support a project that's mission critical.
+I already make enough mo[n](https://liberapay.com/NGnius/)ey, thanks. If you really want, donate to some FOSS foundation and/or support a project that's mission critical.
 
