@@ -1,11 +1,12 @@
 PowerTools is totally bug free and this page does not need to exist! /s
 
+# PowerTools is freezing or the UI is acting strangely
+PowerTools' configuration files may be corrupt. Try deleting everything in `~/.config/powertools` (you'll need root permissions to do this).
+
+
 # PowerTools doesn't work!
 Use the latest version of [Decky](https://github.com/SteamDeckHomebrew/decky-loader) (v2.0 or later).
 As mentioned in the release notes, PowerTools now uses the new Decky UI which isn't available in older versions.
-
-# Powertools UI is frozen (v0.6.0 and earlier)
-Use the touchscreen. Controller controls do not work... [yet](https://github.com/SteamDeckHomebrew/PluginLoader/pull/41).
 
 Friendly reminder: if you don't read the [PluginLoader README](https://github.com/SteamDeckHomebrew/PluginLoader#caveats), you've only got yourself to blame.
 
@@ -15,10 +16,6 @@ Friendly reminder: if you don't read the [PluginLoader README](https://github.co
 The PowerTools files are corrupt or an unsupported version of PluginLoader is being used.
 
 Please re-install the latest release of PowerTools and PluginLoader. Dev or nightly versions (including SteamOS Beta versions) are never guaranteed to work.
-
-# PowerTools UI is broken after SteamOS update (v0.6.0 or earlier)
-
-Sometimes SteamOS changes their UI code, which breaks PowerTools' UI as well. If there's a version of PowerTools released after the SteamOS update, install the latest version of PowerTools. Otherwise, wait for an update to PowerTools which fixes the UI issues.
 
 # PowerTools does not install
 
