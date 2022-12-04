@@ -79,7 +79,10 @@ The Steam Deck is designed to run safely with ~20W of sustained power, so giving
 If you design a custom cooler or dock for safe overclocking and want PowerTools to support it, send one to NGnius.
 
 ## Does this work on SteamOS Beta versions?
-Probably. It isn't tested on Beta because NGnius only has one Steam Deck, but the differences are usually too minor to cause major issues with PowerTools. Using PowerTools on SteamOS Beta isn't officially supported, which means bugs probably won't get fixed.
+Probably. It isn't tested on Beta because NGnius only has one Steam Deck, but the differences are usually too minor to cause major issues with PowerTools. Using PowerTools on SteamOS Beta isn't officially supported, which means bugs probably won't get fixed until they make it to stable SteamOS.
+
+## Do you collect analytics?
+Not really. The only analytics are what GitHub collects (I wish I could turn those off but I can't, sorry) and the [visits counter on the limits server](http://limits.ngni.us:45000/powertools/count). No user-identifying information is collected, and you can turn off the online portion of PowerTools to avoid adding to the counter.
 
 ## Does this work on \<other handheld>?
 No. Consider trying out HandyPT instead, since it has better support for other devices.
