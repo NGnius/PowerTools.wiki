@@ -1,14 +1,16 @@
 PowerTools is totally bug free and this page does not need to exist! /s
 
+# CPU performance is reduced after re-enabling all 8 threads.
+Sometimes CPU threads don't restore correctly for unknown reasons. This isn't a bug in PowerTools, so the only way to fix it is to reboot.
+
 # PowerTools is freezing or the UI is acting strangely
 PowerTools' configuration files may be corrupt. Try deleting everything in `~/.config/powertools` (you'll need root permissions to do this).
-
 
 # PowerTools doesn't work!
 Use the latest version of [Decky](https://github.com/SteamDeckHomebrew/decky-loader) (v2.0 or later).
 As mentioned in the release notes, PowerTools now uses the new Decky UI which isn't available in older versions.
 
-Friendly reminder: if you don't read the [PluginLoader README](https://github.com/SteamDeckHomebrew/PluginLoader#caveats), you've only got yourself to blame.
+Friendly reminder: if you don't read the [PluginLoader README](https://github.com/SteamDeckHomebrew/PluginLoader#caveats), you've only got yourself to blame. Put less tactfully: RTFM.
 
 # PowerTools UI is broken after installation
 (sliders aren't lined up with a notch, settings can't be changed, or everything is plain text)
