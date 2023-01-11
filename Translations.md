@@ -24,6 +24,8 @@ msgstr "translated string"
 
 7. Feel good for helping people
 
+# Original Issue
+https://github.com/NGnius/PowerTools/issues/9
 
 # RTFM
 If all else fails read the reference manual for [gettext translation](https://www.gnu.org/software/gettext/manual/gettext.html#Translators)
