@@ -1,5 +1,5 @@
 Welcome to the PowerTools wiki!
 
-Maybe one day I'll migrate alternate commands and other stuff out of the README and into this...
+Most useful stuff is on the sidebar --->
 
-Actually useful stuff is on the sidebar --->
+If you're looking for early builds, check out my custom decky store: https://not-decky-alpha.ngni.us/plugins
