@@ -98,7 +98,7 @@ Or, if not but you've got way more money than sense, buy an extra device to send
 Because your failure to communicate and/or get a divorce have left you trapped in a prison of your own creation.
 
 ## This is really great, how can I support you?
-I already make enough mo[n](https://liberapay.com/NGnius/)ey, thanks. If you really want, donate to some FOSS foundation and/or support a project that's mission critical, like the KDE Foundation.
+I already make enough money, but if you want to help me buy new hardware to test on you do so on [Liberapay](https://liberapay.com/NGnius/). Alternately, donate to some FOSS foundation and/or support a project that's mission critical, like the KDE Foundation.
 
 ## What's an easter egg?
 In a computer program, it's hidden functionality that's difficult to enable and usually quite useless. Like Easter tradition, the hunt is part of the fun. You never know where the egg may be hidden...
