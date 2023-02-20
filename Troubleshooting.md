@@ -1,5 +1,7 @@
 PowerTools is totally bug free and this page does not need to exist! /s
 
+If you're trying to figure out what's wrong, the log file `/tmp/powertools-rs.log` and the config files in `~/.config/powertools` might be useful.
+
 # CPU performance is reduced after re-enabling all 8 threads.
 Sometimes CPU threads don't restore correctly for unknown reasons. This isn't a bug in PowerTools, so the only way to fix it is to reboot.
 
