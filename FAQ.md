@@ -77,6 +77,8 @@ No, that's five letters
 ## Can this damage my Steam Deck?
 Generally, user software can't damage hardware unless there are already existing issues. Of course, always use responsibly; don't be surprised by a fresh hole in the wall when swinging a hammer at it.
 
+Or, as a wise man once said: "With great power[tools] comes great responsibility".
+
 ## Can this overclock my Steam Deck?
 No, and please don't overclock your Steam Deck.
 The Steam Deck is designed to run safely with ~20W of sustained power, so giving it more heat and voltage to deal with is a surefire way to reduce the lifespan of the device.
