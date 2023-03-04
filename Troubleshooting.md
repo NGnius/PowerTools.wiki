@@ -29,6 +29,6 @@ Refer to https://github.com/NGnius/PowerTools/wiki/Manual-Installation for manua
 ![IT Crowd turn if off and on again](https://d2nzqyyfd6k6c7.cloudfront.net/have_you_tried_turning_it_off_and_on_again.gif)
 
 Please send the log and a detailed description of the issue to NGnius (on [Discord](https://discord.gg/ZU74G2NJzk) or in a GitHub issue).
-The log is located at `/tmp/powertools-rs.log`, but can get deleted when you restart your Deck.
+The log is located at `/tmp/powertools.log`, but can get deleted when you restart your Deck.
 Feel free to poke NGnius on whatever platform, don't be shy -- I can almost guarantee that I'm more awkward than you.
 
