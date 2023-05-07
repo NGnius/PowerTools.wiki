@@ -10,3 +10,6 @@ Please beware that these are likely outdated.
 # Articles
 - https://www.theverge.com/23513517/steam-deck-long-term-test-valve
 - https://www.gamingonlinux.com/2022/05/powertools-is-a-steam-deck-plugin-for-power-users/
+
+# Cameos
+- https://gamerant.com/steam-deck-how-install-decky-loader-guide/
