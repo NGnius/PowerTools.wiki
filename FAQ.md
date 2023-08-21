@@ -109,6 +109,7 @@ Maybe. If it can run SteamOS 3, it can probably run Decky and PowerTools. Though
 
 By the way, if you're the manufacturer of \<other handheld> and you want PowerTools to support it, send the device to NGnius.
 Or, if not but you've got way more money than sense, buy an extra device to send to ~~a random stranger on the internet~~ NGnius.
+In case you're seriously considering this half joke, [my contact info](https://github.com/NGnius/PowerTools/wiki/Contacts) is also on this wiki.
 
 ## Why am I stuck in an unhappy marriage?
 Because your failure to communicate and/or get a divorce have left you trapped in a prison of your own creation.
